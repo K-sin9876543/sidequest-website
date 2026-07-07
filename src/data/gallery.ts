@@ -1,0 +1,78 @@
+import type { GalleryItem } from "@/types";
+
+export const galleryItems: GalleryItem[] = [
+  {
+    id: "g1",
+    imageUrl: "/images/gallery-placeholder-1.svg",
+    eventName: "UCR Food & Toy Drive",
+    campus: "UC Riverside",
+    date: "Nov 2025",
+    category: "fundraisers",
+    credit: "@sidequest.ucr",
+  },
+  {
+    id: "g2",
+    imageUrl: "/images/gallery-placeholder-2.svg",
+    eventName: "Beach Cleanup Day",
+    campus: "UC Riverside",
+    date: "Oct 2025",
+    category: "community-impact",
+    credit: "@sidequest.ucr",
+  },
+  {
+    id: "g3",
+    imageUrl: "/images/gallery-placeholder-3.svg",
+    eventName: "Welcome Week Mixer",
+    campus: "UC Riverside",
+    date: "Sep 2025",
+    category: "official-events",
+    credit: "@sidequest.ucr",
+  },
+  {
+    id: "g4",
+    imageUrl: "/images/gallery-placeholder-4.svg",
+    eventName: "Summer Kickoff Crowd",
+    campus: "UC Riverside",
+    date: "Jul 2025",
+    category: "crowd-shots",
+    credit: "@sidequest.ucr",
+  },
+  {
+    id: "g5",
+    imageUrl: "/images/gallery-placeholder-5.svg",
+    eventName: "Spring Formal Recap",
+    campus: "UC Riverside",
+    date: "May 2025",
+    category: "recaps",
+    credit: "@sidequest.ucr",
+  },
+  {
+    id: "g6",
+    imageUrl: "/images/gallery-placeholder-6.svg",
+    eventName: "Greek Life Partnership Night",
+    campus: "UC Riverside",
+    date: "Apr 2025",
+    category: "campus-partnerships",
+    credit: "@sidequest.ucr",
+  },
+  {
+    id: "g7",
+    imageUrl: "/images/gallery-placeholder-7.svg",
+    eventName: "Chapter Team Meetup",
+    campus: "UC Riverside",
+    date: "Mar 2025",
+    category: "chapter-team",
+    credit: "@sidequest.ucr",
+  },
+];
+
+export const galleryCategories: { value: GalleryItem["category"] | "all"; label: string; description: string }[] = [
+  { value: "all", label: "All", description: "Everything SideQuest has been part of." },
+  { value: "fundraisers", label: "Fundraisers", description: "Drives, donations, and giveback events." },
+  { value: "community-impact", label: "Community Impact", description: "Service days and volunteer work." },
+  { value: "official-events", label: "Official Events", description: "Welcome weeks, mixers, and chapter events." },
+  { value: "crowd-shots", label: "Crowd Shots", description: "The energy, from the floor." },
+  { value: "recaps", label: "Recaps", description: "Photo highlights from past events." },
+  { value: "campus-partnerships", label: "Campus Partnerships", description: "Clubs, Greek life, and student orgs." },
+  { value: "chapter-team", label: "Chapter & Team", description: "The people building SideQuest." },
+];
