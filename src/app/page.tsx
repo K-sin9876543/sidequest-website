@@ -1,11 +1,10 @@
 import Link from "next/link";
 import AnimatedLogo from "@/components/AnimatedLogo";
 import CtaButton from "@/components/CtaButton";
-import EventCard from "@/components/EventCard";
+import UpcomingQuests from "@/components/UpcomingQuests";
 import SectionHeading from "@/components/SectionHeading";
 import SimpleForm from "@/components/forms/SimpleForm";
 import { submitEmailSignup } from "@/app/actions/forms";
-import { events } from "@/data/events";
 import { chapters } from "@/data/chapters";
 
 const FEATURE_BLOCKS = [
@@ -91,16 +90,14 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="px-4 py-20">
+      <section id="upcoming-quests" className="px-4 py-20">
         <div className="mx-auto max-w-6xl">
           <SectionHeading title="Upcoming Quests" />
-          <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {events.map((event) => (
-              <EventCard key={event.slug} event={event} />
-            ))}
-          </div>
-          <div className="mt-10 text-center">
+          <UpcomingQuests />
+          <div className="mt-10 flex flex-wrap justify-center gap-3">
             <CtaButton href="/events" variant="outline">View Events</CtaButton>
+            <CtaButton href="/chapters/ucr" variant="outline">Riverside Members</CtaButton>
+            <CtaButton href="/chapters/cpp" variant="outline">Cal Poly Pomona</CtaButton>
           </div>
         </div>
       </section>

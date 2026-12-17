@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import ChapterProfile from "@/components/ChapterProfile";
 import CtaButton from "@/components/CtaButton";
 import { chapters, getChapterBySlug } from "@/data/chapters";
 
@@ -24,6 +25,7 @@ export default async function ChapterDetailPage({ params }: { params: Promise<{ 
   const chapter = getChapterBySlug(slug);
 
   if (!chapter) notFound();
+  if (slug === "ucr" || slug === "cpp") return <ChapterProfile chapter={chapter} />;
 
   return (
     <div className="px-4 py-16">

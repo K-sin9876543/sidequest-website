@@ -6,7 +6,14 @@ export const chapters: Chapter[] = [
     school: "UC Riverside",
     shortName: "UCR",
     status: "active",
-    description: "The original SideQuest chapter — where it all started.",
+    description: "SideQuest started at UC Riverside in July 2025. Our student team plans campus socials, partners with clubs and organizes service projects across Riverside.",
+  },
+  {
+    slug: "cpp",
+    school: "Cal Poly Pomona",
+    shortName: "Cal Poly Pomona",
+    status: "launching",
+    description: "Scott is building a founding team at Cal Poly Pomona. The chapter will plan its own events and work with UC Riverside on joint activities.",
   },
   {
     slug: "berkeley",

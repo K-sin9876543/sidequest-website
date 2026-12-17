@@ -19,15 +19,15 @@ export default function ChapterCard({ chapter }: { chapter: Chapter }) {
       href={`/chapters/${chapter.slug}`}
       className="group block rounded-2xl border border-white/10 bg-sq-charcoal p-6 transition hover:-translate-y-1 hover:border-white/30"
     >
-      <div className="flex items-center justify-between">
+      <div className="flex items-center justify-between gap-3">
         <h3 className="font-display text-xl text-sq-white">{chapter.school}</h3>
-        <span className={`rounded-full px-3 py-1 text-xs font-semibold ${STATUS_CLASSES[chapter.status]}`}>
+        <span className={`shrink-0 rounded-full px-3 py-1 text-xs font-semibold ${STATUS_CLASSES[chapter.status]}`}>
           {STATUS_LABEL[chapter.status]}
         </span>
       </div>
       <p className="mt-3 text-sm text-sq-silver">{chapter.description}</p>
       <span className="mt-4 inline-block text-sm font-semibold text-sq-blue transition group-hover:translate-x-1">
-        View chapter →
+        {chapter.slug === "ucr" ? "View chapter and members" : "View chapter"}
       </span>
     </Link>
   );
